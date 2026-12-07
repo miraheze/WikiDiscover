@@ -20,6 +20,7 @@
 	"wikidiscover-desc": "Omogoča [[Special:WikiDiscover|odkrivanje vikijev]] v vikifarmi z možnostjo [[Special:CreateWiki|CreateWiki]].",
 	"wikidiscover-header": "Izberite parametre za iskanje",
 	"wikidiscover-header-info": "Vikije v tej farmi lahko iščete tako, da izberete parametre, kot so jezik in drugo.",
+	"wikidiscover-inactivityexempt-table-reason": "Razlog za izjemo",
 	"wikidiscover-label-active": "Aktiven",
 	"wikidiscover-label-any": "(kateri koli)",
 	"wikidiscover-label-closed": "Zaprt",

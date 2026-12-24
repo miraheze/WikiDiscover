@@ -4,7 +4,8 @@
 			"Alireza Ivaz",
 			"Beginneruser",
 			"FarsiNevis",
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
 	"apihelp-query+wikidiscover-example": "تمام ویکی‌ها را در فرم نمایش بده.",
@@ -14,6 +15,7 @@
 	"randomwiki-parameters": "پارامترها را انتخاب کنید",
 	"wikidiscover": "ویکی‌اکتشاف",
 	"wikidiscover-header": "پارامترهای جستجوی خود را انتخاب کنید",
+	"wikidiscover-inactivityexempt-actor-unknown": "ناشناخته",
 	"wikidiscover-table-category": "رده",
 	"wikidiscover-table-description": "توضیحات",
 	"wikidiscover-table-language": "زبان",
